@@ -1,5 +1,5 @@
 # build_pages.sh
-docutils==0.19
+docutils==0.23.1
 
 # generate_docs.sh
 rst-include>=2.1
